@@ -78,10 +78,10 @@ const Contact = () => {
                Chat on WhatsApp
              </a>
              <div className="flex justify-center gap-6 mt-4">
-                <a href="#" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:text-slate-900 transition-colors">
+                <a href="https://github.com/LarryKarani" target="_blank" rel="noopener noreferrer" className="p-3 bg-slate-50 rounded-full text-slate-600 hover:text-slate-900 transition-colors">
                   <Github size={24} />
                 </a>
-                <a href="#" className="p-3 bg-slate-50 rounded-full text-blue-600 hover:text-blue-700 transition-colors">
+                <a href="https://www.linkedin.com/in/larry-karani/" target="_blank" rel="noopener noreferrer" className="p-3 bg-slate-50 rounded-full text-blue-600 hover:text-blue-700 transition-colors">
                   <Linkedin size={24} />
                 </a>
              </div>
